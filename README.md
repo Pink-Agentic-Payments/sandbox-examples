@@ -1,5 +1,7 @@
 # Pink Agentic AI Payments: sandbox examples
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pink-agentic-payments-sandbox-examples-c821d105/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pink-agentic-payments-sandbox-examples-c821d105)
+
 **Pink Agentic AI Payments** (by PinkWallet, early access) is the approval layer between AI agents and company money: plain-language rules, per-agent budgets and human approvals decide each payment before it is made.
 
 > **New:** can you make an AI agent overspend? Try our open challenge against the sandbox (test money only): [overspend-challenge](https://github.com/Pink-Agentic-Payments/overspend-challenge)
